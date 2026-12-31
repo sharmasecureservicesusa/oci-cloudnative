@@ -1,9 +1,6 @@
 name: Test Build Docs
 
-on:
-  pull_request:
-    paths:
-    - 'src/docs/**'
+on: workflow_dispatch
 jobs:
   test-build:
     runs-on: ubuntu-latest

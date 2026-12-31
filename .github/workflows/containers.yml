@@ -1,13 +1,6 @@
 name: Build and Publish Container Images to Registry
 
-on:
-  push:
-    branches: [ master ]
-    paths: ['src/**/VERSION']
-  pull_request:
-    branches: [ master ]
-    paths: ['src/**/VERSION']
-
+on: workflow_dispatch
 jobs:
 
   services_updated:

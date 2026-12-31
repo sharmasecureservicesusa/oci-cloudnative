@@ -1,12 +1,6 @@
 name: Publish Docs
 
-on:
-  push:
-    branches: 
-    - master
-    - docs_update
-    paths:
-    - 'src/docs/**'
+on: workflow_dispatch
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
